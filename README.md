@@ -15,6 +15,9 @@
   <a href="https://t.me/f2payer">
     <img src="https://img.shields.io/badge/Telegram-t.me%2Ff2payer-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
+  <a href="https://chat.whatsapp.com/G8u8GLk8FLRFLIHCijO7rq?s=cl&p=a&iam=2">
+    <img src="https://img.shields.io/badge/WhatsApp-Grup%20Komunitas-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Group" />
+  </a>
   <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026%E2%80%9337)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
 </p>
 
@@ -106,9 +109,6 @@ Monolyst tetap bisa dibuka tanpa akses privilege (untuk melihat info perangkat, 
 
 ### Keamanan Sistem & Privasi
 - **100% Offline, Tanpa Iklan, Tanpa Tracker**: Monolyst tidak mengumpulkan data pribadi, tidak menampilkan iklan, dan tidak mengirim telemetri ke server mana pun.
-- **Tanpa Perubahan Permanen**: Hampir seluruh pengaturan menggunakan API resmi Android (`cmd game`, `cmd power`, `cmd activity`, `settings`, `wm`) dan dapat dikembalikan ke setelan awal kapan saja lewat tombol **Reset** di dalam aplikasi.
-- **Kernel Tuning Aman (Khusus Root)**: Saat profil performa dipakai di perangkat Root, Monolyst **tidak pernah** mengunci permission sysfs dengan `chmod 444` dan **tidak mematikan thermal engine**, sehingga perlindungan suhu bawaan HP tetap bekerja normal.
-- **Proteksi DPI Saat Reboot**: Jika kamu menggunakan *Universal Downscale*, Monolyst otomatis membersihkan override saat shutdown dan memulihkan DPI pasca-boot jika terjadi mismatch.
 - **Kontrol Penuh Akses Privilege**: Kamu dapat mematikan seluruh akses privilege Monolyst kapan saja lewat satu toggle di **Pengaturan**.
 
 ### Catatan untuk Game Online & Anti-Cheat
@@ -123,20 +123,8 @@ Monolyst tetap bisa dibuka tanpa akses privilege (untuk melihat info perangkat, 
 
 ---
 
-## FAQ Singkat
-
-**Q: Kenapa setelah reboot Wireless ADB mati?**  
-A: Android mematikan *Wireless Debugging* saat reboot. Aktifkan fitur **Start on Boot** (membutuhkan `WRITE_SECURE_SETTINGS` yang otomatis diberikan Monolyst saat pertama kali terhubung) dan pastikan Wi-Fi menyala.
-
-**Q: Bagaimana cara mengembalikan resolusi/DPI ke normal?**  
-A: Buka **Universal Downscale** (atau tab Resolusi di Overlay) lalu tekan **Reset Default**. Jika sudah terlanjur tanpa privilege, jalankan `adb shell wm size reset && adb shell wm density reset` dari PC.
-
-**Q: Apakah Monolyst Beta akan menimpa Monolyst versi stabil?**  
-A: Tidak. Versi Beta memakai package terpisah (`org.monolyst.beta`), sehingga aman dipasang bersamaan dengan versi stabil (`org.monolyst`).
-
----
-
 ## Komunitas & Bantuan
 
+- **Grup WhatsApp**: [Gabung Grup WhatsApp](https://chat.whatsapp.com/G8u8GLk8FLRFLIHCijO7rq?s=cl&p=a&iam=2)
 - **Telegram**: [t.me/f2payer](https://t.me/f2payer)
 - **Laporan Bug & Saran Fitur**: buka tiket baru di tab **[Issues](https://github.com/v1slvffy/Monolyst/issues)** (sertakan tipe HP, versi Android, versi Monolyst, dan langkah reproduksi bug).
