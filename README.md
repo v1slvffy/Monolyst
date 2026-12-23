@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <strong>English</strong> | <a href="./README.id.md">Bahasa Indonesia</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/v1slvffy/Monolyst/releases">
     <img src="https://img.shields.io/github/v/release/v1slvffy/Monolyst?include_prereleases&style=for-the-badge&label=Download" alt="Latest Release" />
   </a>
@@ -16,115 +20,115 @@
     <img src="https://img.shields.io/badge/Telegram-t.me%2Ff2payer-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <a href="https://chat.whatsapp.com/G8u8GLk8FLRFLIHCijO7rq?s=cl&p=a&iam=2">
-    <img src="https://img.shields.io/badge/WhatsApp-Grup%20Komunitas-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Group" />
+    <img src="https://img.shields.io/badge/WhatsApp-Community%20Group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Group" />
   </a>
   <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026%E2%80%9337)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
 </p>
 
 ---
 
-## Tentang Monolyst
+## About Monolyst
 
-**Monolyst** adalah aplikasi utilitas Android untuk tuning performa game dan manajemen sistem tingkat lanjut dengan antarmuka **Material 3 Expressive**. Dirancang untuk bekerja di berbagai merek perangkat dan ROM Android (AOSP, Xiaomi HyperOS/MIUI, OPPO/Realme/OnePlus ColorOS, Vivo/iQOO OriginOS/FuntouchOS, Samsung One UI, Infinix/Tecno XOS/HiOS, dan lainnya) melalui **Wireless ADB bawaan**, **Shizuku**, maupun **Root**.
+**Monolyst** is an Android utility app for game performance tuning and advanced system management with a **Material 3 Expressive** interface. Designed to work across a wide range of device brands and Android ROMs (AOSP, Xiaomi HyperOS/MIUI, OPPO/Realme/OnePlus ColorOS, Vivo/iQOO OriginOS/FuntouchOS, Samsung One UI, Infinix/Tecno XOS/HiOS, and more) via **built-in Wireless ADB**, **Shizuku**, or **Root**.
 
 > [!NOTE]
-> Repository ini khusus untuk **rilis resmi aplikasi (APK)**, dokumentasi pengguna, dan pelaporan bug (*Issues*).
+> This repository is dedicated to **official app releases (APK)**, user documentation, and bug reports (*Issues*).
 
 ---
 
-## Fitur Utama
+## Key Features
 
 ### 1. Per-Game Tuning
-- **Game Downscale & Target FPS** per-game berbasis Android Game Mode / Game Intervention.
-- **Refresh Rate Lock** lintas OEM (60 / 90 / 120 / 144 Hz sesuai dukungan layar).
-- **Mode Grafis ANGLE** (*Default*, *Smooth*, *Pixel*) untuk penyesuaian filter tekstur & beban GPU.
-- **Minecraft Tuning Helper** & **App Info Inspector** (detail izin, playtime, cache, force-stop).
+- **Game Downscale & Target FPS** per game based on Android Game Mode / Game Intervention.
+- **Cross-OEM Refresh Rate Lock** (60 / 90 / 120 / 144 Hz depending on display support).
+- **ANGLE Graphics Mode** (*Default*, *Smooth*, *Pixel*) to adjust texture filtering & GPU load.
+- **Minecraft Tuning Helper** & **App Info Inspector** (permission details, playtime, cache, force-stop).
 
 ### 2. Handheld Landscape Mode
-- Tampilan konsol landscape imersif penuh dengan **custom banner per-game** (mendukung gambar, GIF, dan video MP4).
-- **Dock & Library independen**, panel telemetri baterai & suhu real-time, serta Quick Tuning Drawer langsung dari stage utama.
-- **Profil Performa Sistem** (*Powersave*, *Balance*, *Performance*) dan kontrol **Multitasking / Memory Factor**.
+- Full immersive landscape console view with **custom per-game banners** (supports images, GIFs, and MP4 videos).
+- **Independent Dock & Library**, real-time battery & temperature telemetry panel, and a Quick Tuning Drawer right from the main stage.
+- **System Performance Profiles** (*Powersave*, *Balance*, *Performance*) and **Multitasking / Memory Factor** controls.
 
-### 3. In-Game Overlay Real-Time
-- **Auto Overlay on Game**: otomatis muncul saat kamu membuka game dan sembunyi kembali saat keluar ke layar utama.
-- **Telemetri Live & FPS Pill**: pantau FPS, suhu, beban CPU/GPU, RAM, baterai, dan ping jaringan secara real-time dengan tampilan FPS Pill yang bisa dikustomisasi.
-- **Floating Apps (VirtualDisplay)**: buka aplikasi lain mengambang di atas game tanpa mengganggu sesi bermain.
-- **Gyro-to-Touch Injection**: ubah sensor giroskop menjadi input sentuhan untuk game yang belum mendukung giroskop bawaan.
-- **Crosshair Overlay**, **Live Audio Slider** (sinkron dengan tombol volume fisik), **Pemutar Musik Lokal**, dan **Quick Toggles** (Wi-Fi, Mode Pesawat, DND, Rekam Layar, & Resolusi Cepat).
+### 3. Real-Time In-Game Overlay
+- **Auto Overlay on Game**: automatically appears when you launch a game and hides when you return to the home screen.
+- **Live Telemetry & FPS Pill**: monitor FPS, temperature, CPU/GPU load, RAM, battery, and network ping in real time with a customizable FPS Pill.
+- **Floating Apps (VirtualDisplay)**: open other apps floating on top of your game without interrupting gameplay.
+- **Gyro-to-Touch Injection**: convert gyroscope sensor input into touch input for games that do not natively support gyro.
+- **Crosshair Overlay**, **Live Audio Slider** (synced with hardware volume buttons), **Local Music Player**, and **Quick Toggles** (Wi-Fi, Airplane Mode, DND, Screen Record, & Quick Resolution).
 
 ### 4. FPS Record Studio
-- Perekaman FPS dan suhu secara real-time langsung dari SurfaceFlinger.
-- Visualisasi grafik interaktif (FPS rata-rata, **1% Low**, *frame time*, serta grafik suhu CPU/GPU/Baterai).
-- Ekspor sesi rekaman ke format **JSON** dan **CSV** untuk analisis lanjutan.
+- Real-time FPS and temperature recording directly from SurfaceFlinger.
+- Interactive chart visualization (average FPS, **1% Low**, *frame time*, and CPU/GPU/Battery temperature charts).
+- Export recording sessions to **JSON** and **CSV** formats for further analysis.
 
 ### 5. Universal Downscale
-- Override resolusi & DPI layar secara global dengan preset cepat (`100%`, `75%`, `66%`, `50%`) atau angka kustom.
-- Dilengkapi **proteksi otomatis saat shutdown & reboot** untuk mencegah DPI tetap mengecil apabila ROM mereset resolusi fisik saat perangkat dinyalakan ulang.
+- Global screen resolution & DPI override with quick presets (`100%`, `75%`, `66%`, `50%`) or custom values.
+- Includes **automatic shutdown & reboot protection** to prevent DPI from staying shrunk if the ROM resets the physical resolution on reboot.
 
-### 6. Utilitas Sistem & QuickShell
-- Pembersih RAM & cache aplikasi, kompilasi DEX (`speed-profile`, dll.), pengaturan HWUI Renderer (`skiagl`/`skiavk`), driver OpenGL ES / ANGLE, dan Force 4x MSAA.
-- **QuickShell**: konsol perintah shell privileged langsung di dalam aplikasi dengan output real-time dan preset perintah.
-
----
-
-## Persyaratan & Download
-
-- **Android**: minimal **Android 8.0 (API 26)**; fitur **Wireless ADB bawaan** membutuhkan **Android 11+ (API 30)**.
-- Unduh APK resmi melalui halaman **[Releases](https://github.com/v1slvffy/Monolyst/releases)**:
-  - **Latest Release** (`org.monolyst`) — versi stabil untuk pemakaian harian.
-  - **Pre-release / Beta** (`org.monolyst.beta`, nama *Monolyst Beta*) — build uji coba yang bisa dipasang berdampingan tanpa mengganggu versi stabil.
+### 6. System Utilities & QuickShell
+- RAM & app cache cleaner, DEX compilation (`speed-profile`, etc.), HWUI Renderer settings (`skiagl`/`skiavk`), OpenGL ES / ANGLE driver, and Force 4x MSAA.
+- **QuickShell**: privileged shell command console directly inside the app with real-time output and command presets.
 
 ---
 
-## Cara Mengaktifkan & Menggunakan
+## Requirements & Download
 
-Monolyst tetap bisa dibuka tanpa akses privilege (untuk melihat info perangkat, daftar game, pemutar musik, dan overlay dasar), namun **tuning sistem, downscale, FPS Record, Floating Apps VirtualDisplay, dan QuickShell** memerlukan salah satu dari 3 jalur akses berikut:
-
-### Opsi A — Wireless ADB Bawaan (Android 11+, Tanpa PC & Tanpa Root)
-1. Aktifkan **Opsi Pengembang (*Developer Options*)** di Pengaturan HP (*Tentang Ponsel → ketuk Nomor Bentukan 7×*).
-2. Sambungkan HP ke **Wi-Fi**, lalu buka **Opsi Pengembang → Proses debug nirkabel (*Wireless Debugging*)** dan aktifkan.
-3. Buka **Monolyst → Hub Privilege → Wireless ADB**, lalu pilih **Pairing**.
-4. Di menu *Wireless Debugging*, ketuk **Pasangkan perangkat dengan kode penyandingan (*Pair device with pairing code*)**.
-5. Masukkan **kode 6 digit** ke notifikasi/form Monolyst. Setelah tersambung, Monolyst siap digunakan.
-6. *(Opsional)* Aktifkan **Start on Boot** dan **Watchdog** di pengaturan agar koneksi otomatis pulih setelah reboot atau saat Wi-Fi tersambung kembali.
-
-### Opsi B — Shizuku (Android 8+, Tanpa Root)
-1. Pasang dan jalankan aplikasi **Shizuku** sampai statusnya aktif (*Running*).
-2. Buka **Monolyst → Hub Privilege → Shizuku → Berikan Izin**.
-3. Status akan otomatis berubah menjadi **Shizuku Aktif**.
-
-### Opsi C — Root (`su`)
-1. Pastikan perangkat sudah di-root (Magisk / KernelSU / APatch).
-2. Buka **Monolyst → Hub Privilege → Root**, lalu setujui permintaan izin Superuser.
-3. Mode Root akan aktif otomatis dengan dukungan tuning kernel tambahan yang aman.
-
-### Izin Tambahan yang Disarankan
-- **Tampilkan di atas aplikasi lain (*Display over other apps*)** — wajib untuk In-Game Overlay, FPS Pill, Crosshair, dan Floating Apps.
-- **Akses Penggunaan (*Usage Access*)** — dibutuhkan agar **Auto Overlay on Game** bisa mendeteksi game yang sedang dibuka.
-- **Notifikasi & Abaikan Optimasi Baterai** — agar layanan Overlay, Watchdog, dan perekaman FPS tidak dimatikan paksa oleh sistem.
+- **Android**: minimum **Android 8.0 (API 26)**; **built-in Wireless ADB** requires **Android 11+ (API 30)**.
+- Download the official APK from the **[Releases](https://github.com/v1slvffy/Monolyst/releases)** page:
+  - **Latest Release** (`org.monolyst`) — stable version for daily use.
+  - **Pre-release / Beta** (`org.monolyst.beta`, named *Monolyst Beta*) — test build that can be installed side by side without affecting the stable version.
 
 ---
 
-## Apakah Monolyst Aman?
+## How to Activate & Use
 
-### Keamanan Sistem & Privasi
-- **100% Offline, Tanpa Iklan, Tanpa Tracker**: Monolyst tidak mengumpulkan data pribadi, tidak menampilkan iklan, dan tidak mengirim telemetri ke server mana pun.
-- **Kontrol Penuh Akses Privilege**: Kamu dapat mematikan seluruh akses privilege Monolyst kapan saja lewat satu toggle di **Pengaturan**.
+Monolyst can still be opened without privileged access (to view device info, game list, music player, and basic overlay), however **system tuning, downscale, FPS Record, Floating Apps VirtualDisplay, and QuickShell** require one of the following 3 access methods:
 
-### Catatan untuk Game Online & Anti-Cheat
+### Option A — Built-in Wireless ADB (Android 11+, No PC & No Root)
+1. Enable **Developer Options** in your phone Settings (*About Phone → tap Build Number 7×*).
+2. Connect your phone to **Wi-Fi**, then go to **Developer Options → Wireless Debugging** and turn it on.
+3. Open **Monolyst → Privilege Hub → Wireless ADB**, then select **Pairing**.
+4. In the *Wireless Debugging* menu, tap **Pair device with pairing code**.
+5. Enter the **6-digit code** into the Monolyst notification/form. Once connected, Monolyst is ready to use.
+6. *(Optional)* Enable **Start on Boot** and **Watchdog** in settings so the connection automatically recovers after reboot or when Wi-Fi reconnects.
+
+### Option B — Shizuku (Android 8+, No Root)
+1. Install and run the **Shizuku** app until its status is *Running*.
+2. Open **Monolyst → Privilege Hub → Shizuku → Grant Permission**.
+3. The status will automatically change to **Shizuku Active**.
+
+### Option C — Root (`su`)
+1. Make sure your device is rooted (Magisk / KernelSU / APatch).
+2. Open **Monolyst → Privilege Hub → Root**, then approve the Superuser permission request.
+3. Root mode will activate automatically with additional safe kernel tuning support.
+
+### Recommended Additional Permissions
+- **Display over other apps** — required for In-Game Overlay, FPS Pill, Crosshair, and Floating Apps.
+- **Usage Access** — needed so **Auto Overlay on Game** can detect the game currently open.
+- **Notifications & Ignore Battery Optimization** — so the Overlay, Watchdog, and FPS recording services are not forcibly killed by the system.
+
+---
+
+## Is Monolyst Safe?
+
+### System Security & Privacy
+- **100% Offline, No Ads, No Trackers**: Monolyst does not collect personal data, does not display ads, and does not send telemetry to any server.
+- **Full Privilege Access Control**: You can disable all Monolyst privilege access anytime with a single toggle in **Settings**.
+
+### Note on Online Games & Anti-Cheat
 > [!WARNING]
-> Monolyst **bukan cheat** — aplikasi ini tidak memodifikasi file APK/OBB game dan tidak membaca/menyuntikkan memori game.  
-> Meski demikian, beberapa game kompetitif memiliki sistem anti-cheat yang sensitif terhadap:
-> - **Wireless / USB Debugging yang sedang aktif**,
-> - **Overlay pihak ketiga**, atau
-> - **Gyro-to-Touch Injection** (injeksi input sentuhan sistem).
+> Monolyst is **not a cheat** — it does not modify game APK/OBB files and does not read/inject game memory.  
+> However, some competitive games have anti-cheat systems that are sensitive to:
+> - **Active Wireless / USB Debugging**,
+> - **Third-party overlays**, or
+> - **Gyro-to-Touch Injection** (system touch input injection).
 >
-> Gunakan fitur secara bijak sesuai kebijakan (*Terms of Service*) masing-masing game. Risiko penggunaan di game online sepenuhnya menjadi tanggung jawab pengguna.
+> Use features wisely according to each game's *Terms of Service*. Any risk from use in online games is entirely the user's responsibility.
 
 ---
 
-## Komunitas & Bantuan
+## Community & Support
 
-- **Grup WhatsApp**: [Gabung Grup WhatsApp](https://chat.whatsapp.com/G8u8GLk8FLRFLIHCijO7rq?s=cl&p=a&iam=2)
+- **WhatsApp Group**: [Join WhatsApp Group](https://chat.whatsapp.com/G8u8GLk8FLRFLIHCijO7rq?s=cl&p=a&iam=2)
 - **Telegram**: [t.me/f2payer](https://t.me/f2payer)
-- **Laporan Bug & Saran Fitur**: buka tiket baru di tab **[Issues](https://github.com/v1slvffy/Monolyst/issues)** (sertakan tipe HP, versi Android, versi Monolyst, dan langkah reproduksi bug).
+- **Bug Reports & Feature Suggestions**: open a new ticket in the **[Issues](https://github.com/v1slvffy/Monolyst/issues)** tab (include your phone model, Android version, Monolyst version, and steps to reproduce the bug).
